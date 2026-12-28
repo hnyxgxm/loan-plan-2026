@@ -34,5 +34,6 @@ python3 -m http.server 8790   # preview at /loan-plan-2026/
 
 ## Licence
 
-No licence file, which means **all rights reserved**. The derivations and the wording are
-original; the underlying statute and the cited analyses are not ours to license.
+Released under the [MIT + No Capture License (MITNC-1.1)](LICENSE). The derivations and
+the wording are original; the underlying statute and the cited analyses are not ours to
+license.
